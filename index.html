@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#7fd4ff">
+<title>Choo-Choo Control Center</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+
+<div id="menu" class="overlay">
+  <div class="card">
+    <div class="logo">🚂</div>
+    <h1>Choo-Choo<br>Control Center</h1>
+    <button id="btnPlay" class="big play" aria-label="Play">▶</button>
+    <div class="row">
+      <button id="btnScreens" class="pill">🖥️ Use all my screens</button>
+      <button id="btnSound" class="pill">🔊 Sound: on</button>
+    </div>
+    <div id="screenInfo" class="screen-info"></div>
+    <p class="hint">For grown-ups: while playing, press and hold the ⚙️ in the top-right corner for 2 seconds to come back to this menu.</p>
+  </div>
+</div>
+
+<div id="parentBtn" aria-label="Hold for 2 seconds to open the menu">
+  <svg viewBox="0 0 44 44" aria-hidden="true">
+    <circle class="bg" cx="22" cy="22" r="19"/>
+    <circle id="holdRing" class="ring" cx="22" cy="22" r="19"/>
+  </svg>
+  <span>⚙️</span>
+</div>
+
+<script src="js/audio.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/world.js"></script>
+<script src="js/shunt.js"></script>
+<script src="js/actions.js"></script>
+<script src="js/render.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
