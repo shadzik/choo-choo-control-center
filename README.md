@@ -12,6 +12,10 @@ Plain HTML5 Canvas + JavaScript, no build step and no downloads. Sounds are made
 
 Press the big green ▶. The game goes full screen, plays a jingle, and keeps the screen awake.
 
+![The grown-up menu: a big green play button, "Use all my screens" and a sound switch, over the blurred railway](docs/screenshots/menu.png)
+
+*The grown-up menu. The game waits behind it until ▶ is pressed.*
+
 ## Several monitors
 
 - **Chrome / Edge:** press **🖥️ Use all my screens** in the menu and allow *Window management*. A window opens on each extra monitor. Tap each one once to make it full screen, then press ▶ on the main screen. If the browser blocks a window, an **Open screen N** button appears; press it to open that one.
@@ -20,6 +24,10 @@ Press the big green ▶. The game goes full screen, plays a jingle, and keeps th
 All screens show one continuous railway, in left-to-right desk order. Trains drive from one screen to the next. Tunnels sit only at the far left and far right ends.
 
 ## What the little one sees
+
+![Four tracks with trains: the red train is in the station with people getting on, the blue train counts down to leave, the green and purple trains are arriving, and music notes fly up from the yellow button](docs/screenshots/station.png)
+
+*A busy moment. Red is in the station and people are getting on. Blue counts down to leave ("1"). Green and purple are arriving. The ♪ music button was just pressed, so notes are flying.*
 
 | Area | What happens |
 |---|---|
@@ -40,6 +48,14 @@ Taps on the station building, the sky, or empty desk space also do something. Wi
 - Now and then a random key presses another button instead: about 1 key in 8 plays the ♪ music button, about 1 in 12 starts an uncouple show, and about 1 in 12 starts a couple show. A random key starts a show only when no show of that kind is running or waiting, and only after 5 seconds of ordinary traffic since the last one. That way the trains keep moving between shows.
 
 ## Shunting shows
+
+![Uncouple show on the blue track: the engine has pulled away from its wagons and passengers hop out of the doors](docs/screenshots/uncouple.png)
+
+*Uncouple on the blue ★ track. The engine has unhooked and pulled ahead, and everybody hops out of the wagons.*
+
+![Couple show at night on the green track: wagons roll in from the tunnel and hook onto the green engine with a spark, headlights on, moon in the sky](docs/screenshots/couple-night.png)
+
+*Couple at night, after the day/night lever was flipped. Wagons roll in from the tunnel and hook onto the green engine one by one. Watch the spark.*
 
 **Uncouple (pink button):**
 1. The engine unhooks from its wagons (clank and sparks) and pulls forward a little.
@@ -81,4 +97,5 @@ js/render.js      drawing one screen's slice of the world
 js/hud.js         status board + control desk
 js/screens.js     multi-monitor windows (Window Management API)
 js/main.js        input, menu, full screen, main loop
+docs/screenshots/ the pictures in this README
 ```
